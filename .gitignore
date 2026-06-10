@@ -1,0 +1,21 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Test / local tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime output and logs
+logs/
+*.log
+
+# Local/private assets
+owner.jpeg
